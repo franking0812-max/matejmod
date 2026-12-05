@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " T ",
+    "IRI",
+    "IDI"
+  ],
+  "key": {
+    "T": { "item": "minecraft:tnt" },
+    "I": { "item": "minecraft:iron_ingot" },
+    "R": { "item": "minecraft:redstone_block" },
+    "D": { "item": "minecraft:diamond" }
+  },
+  "result": { "id": "matejmod:matej_remote", "count": 1 }
+}
